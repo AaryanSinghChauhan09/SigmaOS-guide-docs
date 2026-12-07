@@ -4,3 +4,9 @@ tier = 4
 description = "Aggregate documentation build"
 contracts = ['docs-indexer', 'manual-page-generator', 'html-docs-viewer']
 upstream_inspirations = ['https://github.com/linuxmint/mintdoc']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-api-documentation"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-api-documentation (working implementation); repo archived (reversible via unarchive)."
