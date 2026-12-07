@@ -11,7 +11,11 @@ pub struct DocsCompiler {
 }
 
 impl DocsCompiler {
-    pub fn new() -> Self { Self { entries: Vec::new() } }
+    pub fn new() -> Self {
+        Self {
+            entries: Vec::new(),
+        }
+    }
     pub fn add_doc(&mut self, section: &str, title: &str, content: &str) {
         self.entries.push(DocumentationEntry {
             section: section.to_string(),
@@ -20,9 +24,14 @@ impl DocsCompiler {
         });
     }
     pub fn find_by_section(&self, section: &str) -> Vec<&DocumentationEntry> {
-        self.entries.iter().filter(|e| e.section == section).collect()
+        self.entries
+            .iter()
+            .filter(|e| e.section == section)
+            .collect()
     }
-    pub fn entry_count(&self) -> usize { self.entries.len() }
+    pub fn entry_count(&self) -> usize {
+        self.entries.len()
+    }
 }
 
 #[cfg(test)]
