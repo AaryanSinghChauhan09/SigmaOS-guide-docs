@@ -1,6 +1,6 @@
 ---
 name: sigmaos-guide-docs-maintenance
-description: Maintain SigmaOS-guide-docs (system): Aggregate documentation build
+description: "Maintain SigmaOS-guide-docs (system): Aggregate documentation build"
 ---
 
 # SigmaOS-guide-docs Maintenance & Parity Skill
