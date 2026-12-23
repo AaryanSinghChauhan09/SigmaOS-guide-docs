@@ -5,7 +5,7 @@ description = "Aggregate documentation build"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['docs-indexer', 'manual-page-generator', 'html-docs-viewer']
-upstream_inspirations = ['https://github.com/linuxmint/mintdoc']
+upstream = ["https://github.com/linuxmint/mintdoc"]
 
 [consolidation]
 status = "consolidated"
