@@ -1,6 +1,7 @@
 ## SigmaOS-guide-docs
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-guide-docs — Development Plan
 - [guide-docs_Wiki](guide-docs_Wiki.md) — SigmaOS-guide-docs Component Wiki
 
 ## Fleet
